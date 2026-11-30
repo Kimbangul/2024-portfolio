@@ -38,6 +38,11 @@ const nextConfig = {
         },
       ],
     });
+    // Node 21+는 전역 navigator가 있어 lottie-web이 서버에서 브라우저 코드를 실행함(document is not defined).
+    // lottie-react는 클라이언트 effect에서만 lottie-web을 쓰므로 서버 번들에서는 빈 모듈로 대체.
+    if (isServer) {
+      config.resolve.alias = { ...config.resolve.alias, 'lottie-web': false };
+    }
     return config;
   },
 };
