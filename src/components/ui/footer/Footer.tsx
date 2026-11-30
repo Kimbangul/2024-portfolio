@@ -18,7 +18,7 @@ const Footer = () => {
             Park Ye rim
           </small>
           <ul className='footer__info'>
-            <li className='footer__info-item footer__year'>© 2024</li>
+            <li className='footer__info-item footer__year'>© {new Date().getFullYear()}</li>
             <li className='footer__info-item'>
               <a className='footer__info-link' href={link.mail} target='_blank'>
                 yerime.dev@gmail.com

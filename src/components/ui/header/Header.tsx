@@ -241,7 +241,7 @@ const Menu = (props: IHeaderMenuProps) => {
                   </div>
                 </div>
                 <ul className='menu__category'></ul>
-                <p className='menu__copy'>Copyright ©2024 | Park Ye rim</p>
+                <p className='menu__copy'>Copyright ©{new Date().getFullYear()} | Park Ye rim</p>
               </div>
             </motion.div>
           </motion.div>
