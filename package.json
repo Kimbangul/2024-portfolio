@@ -8,6 +8,9 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "engines": {
+    "node": "26.x"
+  },
   "dependencies": {
     "@gsap/react": "^2.1.1",
     "@next/third-parties": "^14.2.5",
@@ -22,7 +25,7 @@
     "split-type": "^0.3.4"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@types/node": "^26",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "eslint": "^8",
